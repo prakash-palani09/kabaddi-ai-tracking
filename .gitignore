@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.__pyc
+*.pyo
+*.pyd
+.env
+venv/
+kabaddi_env/
+
+#logs & temp
+*.log
+outputs/
+results/
+
+#OS
+.DS_Store
+Thumbs.db
